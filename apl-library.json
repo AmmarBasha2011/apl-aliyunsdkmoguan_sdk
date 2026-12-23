@@ -1,0 +1,20 @@
+{
+  "name": "aliyunsdkmoguan_sdk",
+  "package": "aliyun-python-sdk-moguan-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة aliyunsdkmoguan_sdk للغة APL",
+  "description": "مكتبة aliyunsdkmoguan_sdk للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkmoguan_sdk.",
+  "entry": "aliyunsdkmoguan_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-moguan-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyunsdkmoguan_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyunsdkmoguan_sdk"
+}
